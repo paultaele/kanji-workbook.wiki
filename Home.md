@@ -2,6 +2,7 @@
 
 * **Local:** C:\Users\ptaele\Documents\GitHub\kanji-workbook
 * **Git:** https://github.com/paultaele/kanji-workbook
+* **Server:** https://www.bluehost.com/
 
 # Running Local Server
 1. Open Wampserver64.
