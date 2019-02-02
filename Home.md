@@ -1,0 +1,10 @@
+# Notes
+
+* **Local:** C:\Users\ptaele\Documents\GitHub\kanji-workbook
+* **Git:** https://github.com/paultaele/kanji-workbook
+
+# Running Local Server
+1. Open Wampserver64.
+2. Go to taskbar, left-click on Wampserver64 icon, and select "Start All Services".
+3. Open web browser and go to: http://localhost/
+
