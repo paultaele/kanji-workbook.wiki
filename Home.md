@@ -1,7 +1,8 @@
 # Notes
 
-* **Local:** C:\Users\ptaele\Documents\GitHub\kanji-workbook
-* **Local Server:** http://localhost/
+* **Local GitHub Code:** C:\Users\ptaele\Documents\GitHub\kanji-workbook
+* **Local Server Code:** C:\wamp64\www\kanji-workbook 
+* **Local Host:** http://localhost/
 * **Local PHP:** http://localhost/phpmyadmin/
 * **Git:** https://github.com/paultaele/kanji-workbook
 * **Server:** https://www.bluehost.com/
